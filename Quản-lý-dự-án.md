@@ -31,6 +31,8 @@ Welcome to the quan-ly-du-an wiki!
 
 + Analoggous estimate ( Top => down )
   1. Chọn các dự án tương đồng => tính trung bình
+  2. Công ty cần có domain chuyên sâu. Từ mô tả của khách + kinh nghiệm => Biết khách cần gì.
+  3. Đưa ra đề xuất để khách mường tượng ra sản phẩm
 
 + Parametric estimating
   1. Nhân số lương với tốc độ
@@ -40,7 +42,7 @@ Welcome to the quan-ly-du-an wiki!
   1. Break down dự án ra để estimate 
   2. Tách càng nhỏ => càng chính xác
   3. Khá mất thời gian
-  4. Format 
+  4. Format chung cho đa phần các công ty
 
 
-_Có thể kết hợp nhiều phương án._
+_Có thể kết hợp nhiều phương án. Độ khó từ phải qua trái. Càng chuyên sấu thì sẽ có thể áp dụng 1 và 2, số 3 sẽ càng ngày càng ít_
