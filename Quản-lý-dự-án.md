@@ -4,7 +4,7 @@ Welcome to the quan-ly-du-an wiki!
 ![image](https://user-images.githubusercontent.com/38683698/165497760-3a807a9e-55b9-4d39-b1c1-354c3b48b1de.png)
 
 
-**1. KHách hàng yêu cầu làm toàn bộ dự án => Project base  => Fixed Cost **
+**1. KHách hàng yêu cầu làm toàn bộ dự án => Project base  => Fixed Cost**
 
 + Khách hàng không giao task thì ngồi chơi
 + Rủi ro do khách push nhiều công việc quá. Mình cần đưa ra căn cứ để estimate time, nếu khách đồng ý thì ok
@@ -19,4 +19,28 @@ Welcome to the quan-ly-du-an wiki!
 
 
 --------------------------------------------------------------------------------------------------------------------------------------------------
-**I. Hợp đồng**
+**I. Căn cứ estimate time**
+- Estimate tốt 
+   + Có căn cứ để khiển khách hàng đồng ý
+   + Không hẳn là chính xác
+   + 
+
+**I. Phương pháp estimate time**
+
+![image](https://user-images.githubusercontent.com/38683698/165504407-7afcb16b-40af-4c39-bde4-f747088cfd28.png)
+
++ Analoggous estimate ( Top => down )
+  1. Chọn các dự án tương đồng => tính trung bình
+
++ Parametric estimating
+  1. Nhân số lương với tốc độ
+  2. Cần chọn con số thích hợp để còn giải trình
+
++ Bottom up estimating
+  1. Break down dự án ra để estimate 
+  2. Tách càng nhỏ => càng chính xác
+  3. Khá mất thời gian
+  4. Format 
+
+
+_Có thể kết hợp nhiều phương án._
