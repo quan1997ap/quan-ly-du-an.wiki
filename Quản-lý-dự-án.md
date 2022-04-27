@@ -46,3 +46,13 @@ Welcome to the quan-ly-du-an wiki!
 
 
 _Có thể kết hợp nhiều phương án. Độ khó từ phải qua trái. Càng chuyên sấu thì sẽ có thể áp dụng 1 và 2, số 3 sẽ càng ngày càng ít_
+_Đi từ thằng Bottom up để logtime, từ đó làm sở cứ để có thể giúp estimate trong tương lại. Giúp tái sử dụng_ 
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+**II. Những thành phần cần tham gia estimate time**
+
+Nên chỉ để người chịu trách nhiệm. PM tự quyết là tốt nhất.
+PM nên tham khảo ý kiến của các thành viên tham gia dự án rồi thống nhất.
+
