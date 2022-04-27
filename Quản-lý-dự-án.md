@@ -54,5 +54,5 @@ _Đi từ thằng Bottom up để logtime, từ đó làm sở cứ để có th
 **II. Những thành phần cần tham gia estimate time**
 
 Nên chỉ để người chịu trách nhiệm. PM tự quyết là tốt nhất.
-PM nên tham khảo ý kiến của các thành viên tham gia dự án rồi thống nhất.
+PM nên tham khảo ý kiến của các thành viên tham gia dự án rồi thống nhất và đưa ra con số
 
