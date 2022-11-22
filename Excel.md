@@ -1,4 +1,4 @@
-1. Tạo dropdown nhập liêu
+### 1. Tạo dropdown nhập liêu
 
 ![image](https://user-images.githubusercontent.com/38683698/203212529-63b3db3e-e405-4f34-9310-bdc07ea155ee.png)
 
@@ -6,3 +6,6 @@
 
 ![image](https://user-images.githubusercontent.com/38683698/203212737-049edc7c-dbfe-4db5-97d0-5cee3d97a46c.png)
 
+
+### 1. Tạo bộ lọc để không ảnh hưởng đến view của người khác
+![image](https://user-images.githubusercontent.com/38683698/203215570-963aeb8f-d91b-470a-b04b-373ef7991af8.png)
