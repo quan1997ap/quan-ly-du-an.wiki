@@ -1,0 +1,8 @@
+1. Tạo dropdown nhập liêu
+
+![image](https://user-images.githubusercontent.com/38683698/203212529-63b3db3e-e405-4f34-9310-bdc07ea155ee.png)
+
+![image](https://user-images.githubusercontent.com/38683698/203212596-cde9bcee-372f-4bc2-b016-75dba7c280d2.png)
+
+![image](https://user-images.githubusercontent.com/38683698/203212737-049edc7c-dbfe-4db5-97d0-5cee3d97a46c.png)
+
