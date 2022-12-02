@@ -9,3 +9,5 @@
 
 ### 2. Tạo bộ lọc để không ảnh hưởng đến view của người khác
 ![image](https://user-images.githubusercontent.com/38683698/203215570-963aeb8f-d91b-470a-b04b-373ef7991af8.png)
+
+
