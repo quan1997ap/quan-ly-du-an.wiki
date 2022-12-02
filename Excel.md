@@ -11,3 +11,5 @@
 ![image](https://user-images.githubusercontent.com/38683698/203215570-963aeb8f-d91b-470a-b04b-373ef7991af8.png)
 
 
+### 3. Đổi màu trạng thái trong dropdown
+![image](https://user-images.githubusercontent.com/38683698/205209819-87b9d513-aca8-45c6-ab41-379b0b1f5206.png)
