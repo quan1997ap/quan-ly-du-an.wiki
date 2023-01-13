@@ -12,4 +12,4 @@
 
 
 ### 3. Đổi màu trạng thái trong dropdown
-![image](https://user-images.githubusercontent.com/38683698/205209819-87b9d513-aca8-45c6-ab41-379b0b1f5206.png)
+![image](https://user-images.githubusercontent.com/38683698/212227015-1e07565c-9baa-4568-9716-3ab36ac06736.png)
