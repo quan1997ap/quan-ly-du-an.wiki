@@ -6,9 +6,9 @@
 5. SAS ~Requirement Definition
 
 6
-DD: detail design
-SD: Software design document
-BD: Basic Design
+- DD: detail design
+- SD: Software design document
+- BD: Basic Design
 
 7.
 SRS là từ viết tắt của Software Requirement Specification – tài liệu đặc tả yêu cầu, nhằm mô tả chi tiết các yêu cầu chức năng và phi chức năng của hệ thống. 
